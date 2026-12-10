@@ -7,7 +7,7 @@ import {
   twitterMeta,
 } from "@/lib/seo";
 import { useQuery } from "@tanstack/react-query";
-import { Phone, CheckCircle2 } from "lucide-react";
+import { Phone, CheckCircle2, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ImagePlaceholder } from "@/components/site/ImagePlaceholder";
 import { GuaranteeBadge } from "@/components/site/GuaranteeBadge";
@@ -24,7 +24,7 @@ import {
 } from "@/components/site/icons/WhyChooseIcons";
 import { getServiceIcon, getServiceCategoryIconClassName } from "@/lib/service-category-icons";
 import { listFeaturedServices, listFeaturedProjects, getSiteSettings } from "@/lib/site.functions";
-import { BOOKING_URL, WORK_MAP_URL, WORK_MAP_EMBED_URL } from "@/lib/site-data";
+import { BOOKING_URL, GOOGLE_MAPS_URL, WORK_MAP_URL, WORK_MAP_EMBED_URL } from "@/lib/site-data";
 
 const ADVANTAGES = [
   {
@@ -236,6 +236,14 @@ function Home() {
               $95 diagnostic fee —{" "}
               <span className="font-medium">waived when the repair is completed</span>.
             </p>
+            <a
+              href={GOOGLE_MAPS_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-3 inline-flex w-fit items-center gap-2 text-sm font-medium text-white underline underline-offset-4 drop-shadow-[0_2px_6px_rgba(0,0,0,0.7)] hover:text-white/80"
+            >
+              <MapPin className="h-4 w-4" aria-hidden /> Find us on Google Maps
+            </a>
             <div className="mt-6 hidden sm:block">
               <GuaranteeBadge variant="dark" className="w-fit" />
             </div>

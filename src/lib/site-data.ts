@@ -26,6 +26,9 @@ export const WORK_MAP_EMBED_URL = `https://www.google.com/maps/d/embed?mid=${WOR
 // below and the landing page shows the stars automatically.
 export const GOOGLE_PROFILE_URL = "https://share.google/zgI4sJhJVNkS0nOGs";
 
+// Google Maps listing of the business (linked from the home page hero).
+export const GOOGLE_MAPS_URL = "https://maps.app.goo.gl/8DUUNE6sawhbNNvS6";
+
 // TODO: social_links is still empty — add the real Charlotte Google
 // Reviews/Yelp/Instagram/Facebook/YouTube URLs once you have them.
 export const siteSettings: SiteSettings = {
