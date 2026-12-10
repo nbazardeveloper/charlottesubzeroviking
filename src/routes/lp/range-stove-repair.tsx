@@ -12,6 +12,7 @@ import {
 } from "@/components/ui/accordion";
 import { ImagePlaceholder } from "@/components/site/ImagePlaceholder";
 import { GuaranteeBadge } from "@/components/site/GuaranteeBadge";
+import { MapsLink } from "@/components/site/MapsLink";
 import { getSiteSettings } from "@/lib/site.functions";
 import { absUrl, twitterMeta } from "@/lib/seo";
 import {
@@ -278,6 +279,7 @@ function RangeStoveRepairLanding() {
             <p className="mt-3 text-xs text-muted-foreground">
               Same-day response, most repairs finished in one visit.
             </p>
+            <MapsLink />
           </div>
           <ImagePlaceholder
             aspect="video"

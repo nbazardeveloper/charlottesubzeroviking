@@ -22,6 +22,7 @@ import {
 } from "@/components/ui/accordion";
 import { ImagePlaceholder } from "@/components/site/ImagePlaceholder";
 import { GuaranteeBadge } from "@/components/site/GuaranteeBadge";
+import { MapsLink } from "@/components/site/MapsLink";
 import { getSiteSettings } from "@/lib/site.functions";
 import {
   DiagnosticsIcon,
@@ -210,6 +211,7 @@ export function BrandLanding({ config }: { config: BrandLandingConfig }) {
               <span className="font-medium">waived when the repair is completed</span>.{" "}
               {config.sameDayNote}
             </p>
+            <MapsLink variant="dark" />
           </div>
         </div>
       </section>

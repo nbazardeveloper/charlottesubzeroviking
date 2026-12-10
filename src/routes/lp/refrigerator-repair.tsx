@@ -25,6 +25,7 @@ import {
 } from "@/components/ui/accordion";
 import { ImagePlaceholder } from "@/components/site/ImagePlaceholder";
 import { GuaranteeBadge } from "@/components/site/GuaranteeBadge";
+import { MapsLink } from "@/components/site/MapsLink";
 import { getSiteSettings } from "@/lib/site.functions";
 import { absUrl, twitterMeta } from "@/lib/seo";
 import {
@@ -375,6 +376,7 @@ function RefrigeratorRepairLanding() {
               $95 diagnostic fee —{" "}
               <span className="font-medium">waived when the repair is completed</span>.
             </p>
+            <MapsLink variant="dark" />
           </div>
         </div>
       </section>
