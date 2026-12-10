@@ -237,7 +237,7 @@ function Home() {
               $95 diagnostic fee —{" "}
               <span className="font-medium">waived when the repair is completed</span>.
             </p>
-            <MapsLink variant="dark" />
+            <MapsLink />
             <div className="mt-6 hidden sm:block">
               <GuaranteeBadge variant="dark" className="w-fit" />
             </div>

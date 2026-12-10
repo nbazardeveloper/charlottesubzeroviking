@@ -1,22 +1,29 @@
-import { MapPin } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
+import { GoogleIcon } from "@/components/site/BrandIcons";
 import { GOOGLE_MAPS_URL } from "@/lib/site-data";
-import { cn } from "@/lib/utils";
 
-/** "Find us on Google Maps" link for hero blocks. `dark` is for photo backgrounds. */
-export function MapsLink({ variant = "light" }: { variant?: "light" | "dark" }) {
+/** "Find us on Google Maps" button for hero blocks, readable on photos and light backgrounds. */
+export function MapsLink() {
   return (
     <a
       href={GOOGLE_MAPS_URL}
       target="_blank"
       rel="noopener noreferrer"
-      className={cn(
-        "mt-3 flex w-fit items-center gap-2 text-sm font-medium underline underline-offset-4",
-        variant === "dark"
-          ? "text-white drop-shadow-[0_2px_6px_rgba(0,0,0,0.7)] hover:text-white/80"
-          : "text-accent hover:text-accent/80",
-      )}
+      className="group mt-5 flex w-fit items-center gap-3 rounded-xl border border-black/10 bg-white py-3 pl-3 pr-4 text-left shadow-lg transition hover:-translate-y-0.5 hover:shadow-xl"
     >
-      <MapPin className="h-4 w-4" aria-hidden /> Find us on Google Maps
+      <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full border border-black/5 bg-white shadow-sm">
+        <GoogleIcon className="h-7 w-7" />
+      </span>
+      <span>
+        <span className="block text-base font-semibold leading-tight text-neutral-900">
+          Find us on Google Maps
+        </span>
+        <span className="mt-1 block text-xs text-neutral-600">View our business profile</span>
+      </span>
+      <ArrowUpRight
+        className="ml-1 h-5 w-5 flex-shrink-0 text-neutral-500 transition group-hover:text-neutral-900"
+        aria-hidden
+      />
     </a>
   );
 }

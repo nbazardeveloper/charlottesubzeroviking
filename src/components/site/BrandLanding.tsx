@@ -211,7 +211,7 @@ export function BrandLanding({ config }: { config: BrandLandingConfig }) {
               <span className="font-medium">waived when the repair is completed</span>.{" "}
               {config.sameDayNote}
             </p>
-            <MapsLink variant="dark" />
+            <MapsLink />
           </div>
         </div>
       </section>

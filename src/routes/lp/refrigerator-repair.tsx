@@ -376,7 +376,7 @@ function RefrigeratorRepairLanding() {
               $95 diagnostic fee —{" "}
               <span className="font-medium">waived when the repair is completed</span>.
             </p>
-            <MapsLink variant="dark" />
+            <MapsLink />
           </div>
         </div>
       </section>
