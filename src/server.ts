@@ -44,12 +44,23 @@ function isH3SwallowedErrorBody(body: string): boolean {
   }
 }
 
+// A deploy can briefly 404 a new hashed chunk while Cloudflare switches versions.
+// Cached, that 404 keeps the page broken in the visitor's browser for hours.
+function preventCachingMissingAsset(request: Request, response: Response): Response {
+  if (response.status !== 404 || !new URL(request.url).pathname.startsWith("/assets/")) {
+    return response;
+  }
+  const uncached = new Response(response.body, response);
+  uncached.headers.set("cache-control", "no-store");
+  return uncached;
+}
+
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
-      return await normalizeCatastrophicSsrResponse(response);
+      return preventCachingMissingAsset(request, await normalizeCatastrophicSsrResponse(response));
     } catch (error) {
       console.error(error);
       return new Response(renderErrorPage(), {
