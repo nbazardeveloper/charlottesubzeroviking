@@ -33,7 +33,7 @@ export const siteSettings: SiteSettings = {
   phone: "+1 (888) 988-8790",
   email: "info@bestsubzerovikingservices.com",
   address: null,
-  hours: "Mon–Sat: 8:00 AM – 7:00 PM",
+  hours: "Mon–Sun: 8:00 AM – 7:00 PM",
   diagnostic_fee: "$95, waived when the repair is completed",
   social_links: {},
   review_count: null,

@@ -22,7 +22,7 @@ import {
   LOCAL_BUSINESS_ADDRESS,
   LOCAL_BUSINESS_HOURS,
 } from "@/lib/seo";
-import { BOOKING_URL } from "@/lib/site-data";
+import { BOOKING_URL, GOOGLE_PROFILE_URL } from "@/lib/site-data";
 
 // Toasts (sonner) are only ever triggered by form submissions (lead form,
 // admin, auth) — never needed for the initial render of any page. Loading
@@ -210,7 +210,10 @@ document.addEventListener('click', function (e) {
             "Huntersville",
             "Lake Norman",
           ],
-          sameAs: [],
+          sameAs: [
+            GOOGLE_PROFILE_URL,
+            "https://ezlocal.com/nc/matthews/appliance-repair-service/0919907417",
+          ],
         }),
       },
     ],

@@ -18,6 +18,14 @@ const FAQ = [
     a: "The diagnostic fee is $95, and it's waived when you complete the repair with us.",
   },
   {
+    q: "What payment methods do you accept?",
+    a: "We accept cash, credit cards, Zelle, Venmo and checks. Invoicing is available for regular clients.",
+  },
+  {
+    q: "What are your hours?",
+    a: "We are open 7 days a week, 8:00 AM to 7:00 PM. You can request service online 24/7.",
+  },
+  {
     q: "Do you use OEM parts?",
     a: "We use OEM or manufacturer-approved parts whenever available.",
   },

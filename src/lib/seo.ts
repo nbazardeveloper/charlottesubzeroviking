@@ -42,7 +42,7 @@ export const LOCAL_BUSINESS_ADDRESS = {
 
 export const LOCAL_BUSINESS_HOURS = {
   "@type": "OpeningHoursSpecification",
-  dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+  dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
   opens: "08:00",
   closes: "19:00",
 } as const;
