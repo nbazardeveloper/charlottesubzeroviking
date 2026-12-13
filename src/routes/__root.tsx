@@ -144,6 +144,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "apple-touch-icon", href: "/favicon-512.png" },
     ],
     scripts: [
+      // Google Tag Manager (GTM-W9QN4VR8). The gtm.start push is what fires
+      // the container's "All Pages" triggers. dataLayer and gtag() are shared
+      // with the Google Ads tag below.
+      {
+        children: `window.dataLayer = window.dataLayer || [];
+window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});`,
+      },
+      { src: "https://www.googletagmanager.com/gtm.js?id=GTM-W9QN4VR8", async: true },
       // Google Ads tag (AW-18538886791) — Charlotte account.
       { src: "https://www.googletagmanager.com/gtag/js?id=AW-18538886791", async: true },
       {
